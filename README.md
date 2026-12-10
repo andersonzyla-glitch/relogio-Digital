@@ -4,7 +4,7 @@ Um relógio digital feito com HTML, CSS e JavaScript. Ele mostra a hora atual e 
 
 ## Prévia
 
-![Relógio Digital](screenshot.png)
+![Relógio Digital](https://github.com/andersonzyla-glitch/relogio-Digital/commit/7f9fb1195e36b5714e04c719c81ecb1abdc902f9#diff-19ff67357a57f83f30fc9de3ee7218b6fc8c68d2470282453e502eb5faebf328)
 
 ## Tecnologias
 
